@@ -1,0 +1,6 @@
+{
+  "TYPES": {
+    "Actor": { "character": "Character", "creature": "Creature" },
+    "Item": { "herb": "Herb", "gear": "Item", "ability": "Ability" }
+  }
+}

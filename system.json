@@ -1,0 +1,30 @@
+{
+  "id": "bunnies-burrows",
+  "title": "Bunnies & Burrows",
+  "description": "Bunnies & Burrows (2018 edition) for Foundry VTT: rabbits and their non-rabbit friends, the eight traits with levels and Advancement Points, battleboard combat with Attack and Defend dice and the Combat Tactics Card, pursuit tactics, profession special abilities, handicaps and injuries, and compendia of herbs and creatures.",
+  "version": "0.1.2",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [{ "name": "Jeremy Clifford" }],
+  "url": "https://github.com/gmjeremynow/bunnies-burrows",
+  "manifest": "https://github.com/gmjeremynow/bunnies-burrows/releases/latest/download/system.json",
+  "download": "https://github.com/gmjeremynow/bunnies-burrows/releases/download/v0.1.2/bunnies-burrows.zip",
+  "esmodules": ["bunnies-burrows.mjs"],
+  "styles": ["styles/bunnies-burrows.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "Actor": {
+      "character": { "htmlFields": ["details.biography", "details.notes"] },
+      "creature": { "htmlFields": ["description", "notes"] }
+    },
+    "Item": {
+      "herb": { "htmlFields": ["description"] },
+      "gear": { "htmlFields": ["description"] },
+      "ability": { "htmlFields": ["description"] }
+    }
+  },
+  "socket": true,
+  "grid": { "distance": 1, "units": "m" },
+  "primaryTokenAttribute": "hp",
+  "initiative": "@initiative",
+  "flags": {}
+}

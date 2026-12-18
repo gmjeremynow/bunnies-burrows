@@ -1,0 +1,48 @@
+<div class="bnb-sheet">
+  <header class="sheet-head item-head">
+    <img class="portrait small" src="{{item.img}}" data-action="editImage" data-edit="img" alt="{{item.name}}">
+    <input class="char-name" type="text" name="name" value="{{item.name}}" placeholder="Name">
+  </header>
+  <section class="tab-scroll">
+    {{#if is.herb}}
+    <div class="grid-3">
+      <label class="fld narrow"><span>Number</span><input type="number" name="system.number" value="{{system.number}}" data-dtype="Number"></label>
+      <label class="fld"><span>Effect class</span><input type="text" name="system.effectClass" value="{{system.effectClass}}"></label>
+      <label class="fld narrow"><span>Trait</span><input type="text" name="system.trait" value="{{system.trait}}"></label>
+      <label class="fld"><span>Odor clarity</span><input type="text" name="system.clarity" value="{{system.clarity}}"></label>
+      <label class="fld"><span>Quality</span><input type="text" name="system.quality" value="{{system.quality}}"></label>
+      <label class="fld"><span>Tone</span><input type="text" name="system.tone" value="{{system.tone}}"></label>
+      <label class="fld"><span>Source</span><input type="text" name="system.source" value="{{system.source}}"></label>
+      <label class="fld"><span>Part</span><input type="text" name="system.part" value="{{system.part}}"></label>
+      <label class="fld"><span>Preparation</span><input type="text" name="system.prep" value="{{system.prep}}"></label>
+      <label class="fld"><span>Delivery</span><input type="text" name="system.delivery" value="{{system.delivery}}"></label>
+    </div>
+    <label class="fld"><span>Habitat</span><input type="text" name="system.habitat" value="{{system.habitat}}"></label>
+    <label class="fld"><span>Effect</span><input type="text" name="system.effect" value="{{system.effect}}"></label>
+    <div class="grid-3">
+      <label class="fld"><span>Roll</span><select name="system.kind">{{#each kinds}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Formula (@sml = preparer's SML)</span><input type="text" name="system.formula" value="{{system.formula}}"></label>
+      <label class="fld narrow"><span>Preparer's SML Rating</span><input type="number" name="system.preparerSml" value="{{system.preparerSml}}" data-dtype="Number"></label>
+      <label class="fld narrow"><span>Quantity</span><input type="number" name="system.quantity" value="{{system.quantity}}" data-dtype="Number"></label>
+      <label class="fld"><span>Carried</span><select name="system.carried">{{#each carry}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="check"><input type="checkbox" name="system.prepared" {{#if system.prepared}}checked{{/if}}> Prepared</label>
+    </div>
+    {{/if}}
+    {{#if is.gear}}
+    <div class="grid-3">
+      <label class="fld"><span>Kind</span><select name="system.kind">{{#each gearKinds}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld narrow"><span>Quantity</span><input type="number" name="system.quantity" value="{{system.quantity}}" data-dtype="Number"></label>
+      <label class="fld"><span>Carried</span><select name="system.carried">{{#each carry}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+    </div>
+    {{/if}}
+    {{#if is.ability}}
+    <div class="grid-3">
+      <label class="fld"><span>Used in</span><select name="system.when">{{#each whens}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Roll 1d6 +</span><select name="system.selfTrait">{{#each traitOpts}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>vs 1d6 +</span><select name="system.vsTrait">{{#each vsOpts}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld narrow"><span>or vs DV</span><input type="number" name="system.dv" value="{{system.dv}}" data-dtype="Number"></label>
+    </div>
+    {{/if}}
+    <div class="box"><h3>Description</h3><div class="pm-slot" data-pm-name="system.description" data-pm-enriched="enrichedDesc"></div></div>
+  </section>
+</div>

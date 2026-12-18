@@ -1,0 +1,223 @@
+<div class="bnb-sheet">
+  <header class="sheet-head">
+    <img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Change portrait">
+    <div class="head-main">
+      <input class="char-name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+      <div class="head-fields">
+        <label class="fld"><span>Species</span><select name="system.details.species">{{#each species}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld"><span>Profession</span><select name="system.profession">{{#each professions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld narrow"><span>Gender</span><input type="text" name="system.details.gender" value="{{system.details.gender}}"></label>
+        <label class="fld narrow"><span>Age (years)</span><input type="number" name="system.details.age" value="{{system.details.age}}" data-dtype="Number"></label>
+        <label class="fld"><span>Player</span><input type="text" name="system.details.player" value="{{system.details.player}}"></label>
+      </div>
+      <div class="title-line">{{system.speciesLabel}} {{profLabel}} <span class="muted">· Primary Trait {{primaryLabel}}{{#if speciesNotes}} · {{speciesNotes}}{{/if}}</span></div>
+    </div>
+    <div class="vitals">
+      <div class="vital hp">
+        <span class="vital-label">Hit Points</span>
+        <div class="hp-pair">
+          <input type="number" name="system.hp.value" value="{{system.hp.value}}" data-dtype="Number">
+          <span class="slash">/</span>
+          {{#if system.hp.override}}<input type="number" name="system.hp.max" value="{{system.hp.max}}" data-dtype="Number">{{else}}<span class="hp-max" title="{{system.hpFormulaText}}">{{system.hp.max}}</span>{{/if}}
+        </div>
+        <div class="mini-row">
+          <button type="button" class="mini" data-action="damage" title="Take damage"><i class="fa-solid fa-burst"></i></button>
+          <button type="button" class="mini" data-action="damage" data-heal="1" title="Heal"><i class="fa-solid fa-heart"></i></button>
+          <button type="button" class="mini" data-action="sleep" title="Sleep 4 hours and heal"><i class="fa-solid fa-moon"></i></button>
+        </div>
+      </div>
+      <div class="vital">
+        <span class="vital-label">AP</span>
+        <div class="ap-pair">
+          <label title="Earned"><span>Earned</span><input type="number" name="system.ap.earned" value="{{system.ap.earned}}" data-dtype="Number"></label>
+          <label title="Unspent"><span>Unspent</span><input type="number" name="system.ap.unspent" value="{{system.ap.unspent}}" data-dtype="Number"></label>
+        </div>
+      </div>
+      <div class="vital mp" title="Combat movement points: SPD Rating + 2">
+        <span class="vital-label">MP</span>
+        <span class="big-num">{{system.mp}}</span>
+        <span class="sub">Roving {{system.roving}} · Run {{system.running}}</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs">
+    <a data-action="sheetTab" data-tab="main">Traits</a>
+    <a data-action="sheetTab" data-tab="combat">Combat</a>
+    <a data-action="sheetTab" data-tab="abilities">Abilities</a>
+    <a data-action="sheetTab" data-tab="gear">Herbs &amp; Carrying</a>
+    <a data-action="sheetTab" data-tab="notes">Notes</a>
+  </nav>
+
+  <section class="tab-scroll">
+    {{!-- ======================= TRAITS ======================= --}}
+    <div class="tab-body" data-tab="main">
+      {{#if fresh}}<div class="callout"><span>New character? Roll traits by species, apply the +2 / +1+1+1 adjustment and choose a profession.</span>
+        <button type="button" data-action="newCharacter"><i class="fa-solid fa-dice"></i> Create character</button></div>{{/if}}
+      <div class="box">
+        <h3>Traits <span class="hint">Rating = Level + Base Bonus. Click a trait to roll 1d6 + Rating vs a DV (shift: Moderate, DV 6).</span>
+          {{#unless fresh}}<button type="button" class="mini-text add" data-action="newCharacter" title="Reroll this character from scratch"><i class="fa-solid fa-dice"></i> Reroll</button>{{/unless}}</h3>
+        <table class="traits">
+          <thead><tr><th></th><th>Value</th><th>Bonus</th><th class="lvl-head">Level <span class="nums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></span></th><th>Mod</th><th>Rating</th><th></th></tr></thead>
+          <tbody>
+          {{#each traits}}
+          <tr class="{{#if primary}}primary{{/if}}">
+            <th><a data-action="check" data-trait="{{key}}" title="{{uses}}">{{label}} <span class="abbr">({{abbr}})</span></a></th>
+            <td><input type="number" name="system.traits.{{key}}.value" value="{{value}}" data-dtype="Number" title="{{dice}}"></td>
+            <td class="shade">{{#if bonus}}+{{bonus}}{{else}}0{{/if}}</td>
+            <td class="boxes">{{#each boxes}}<span class="lbox {{#if filled}}filled{{/if}} {{#if locked}}locked{{/if}} {{#if next}}next{{/if}}" {{#if next}}data-action="raise" data-trait="{{../key}}" title="Raise to Level {{n}} for {{n}} AP"{{/if}}></span>{{/each}}
+              {{#if level}}<a class="undo" data-action="lower" data-trait="{{key}}" title="Undo the last level (refund AP)"><i class="fa-solid fa-rotate-left"></i></a>{{/if}}</td>
+            <td><input type="number" class="mod" name="system.traits.{{key}}.mod" value="{{mod}}" data-dtype="Number" title="Temporary modifier (herbs, joeys)"></td>
+            <td class="rating"><strong>{{rating}}</strong>{{#if injury}}<span class="inj" title="Injuries">-{{injury}}</span>{{/if}}{{#if status}}<span class="inj" title="Handicaps">{{status}}</span>{{/if}}</td>
+            <td class="hint">{{#if atMax}}max L{{max}}{{else}}next {{cost}} AP{{/if}}{{#if over}} <span class="warn">over max</span>{{/if}}</td>
+          </tr>
+          {{/each}}
+          </tbody>
+        </table>
+        <div class="save-row">
+          <button type="button" data-action="shock"><i class="fa-solid fa-bolt"></i> Shock save</button>
+          <button type="button" data-action="resistPoison"><i class="fa-solid fa-skull-crossbones"></i> Resist poison</button>
+          <button type="button" data-action="resistDisease"><i class="fa-solid fa-virus"></i> Resist disease</button>
+          <span class="hint">Jump {{system.jump}} body-lengths · carry ~{{system.carryKg}} kg</span>
+        </div>
+      </div>
+
+      <div class="cols-3">
+        <div class="box">
+          <h3>Injuries <a class="add" data-action="addInjury"><i class="fa-solid fa-plus"></i></a></h3>
+          {{#each injuries}}
+          <div class="inj-row">
+            <select name="system.injuries.{{i}}.location">{{#each locations}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+            <label class="check" title="Permanent"><input type="checkbox" name="system.injuries.{{i}}.permanent" {{#if permanent}}checked{{/if}}>Perm.</label>
+            <input type="text" name="system.injuries.{{i}}.note" value="{{note}}" placeholder="note">
+            <a data-action="removeInjury" data-index="{{i}}"><i class="fa-solid fa-trash"></i></a>
+          </div>
+          {{else}}<p class="hint">None.</p>{{/each}}
+        </div>
+        <div class="box">
+          <h3>Pursuit Tactics <span class="hint">{{system.basicTacticKnown}} / {{system.basicTacticLimit}} known</span></h3>
+          {{#if tacticsOver}}<p class="warn">More basic tactics than INT or MYS Rating allows.</p>{{/if}}
+          <div class="uses">Uses this pursuit: <strong>{{system.tacticsLeft}}</strong> of {{system.tacticUses}} <a data-action="resetPursuit" title="New pursuit"><i class="fa-solid fa-rotate"></i></a></div>
+          <ul class="tactic-list">
+          {{#each pursuit}}
+            <li><label class="check"><input type="checkbox" name="system.pursuit.known.{{key}}" {{#if known}}checked{{/if}}></label>
+              <a data-action="tactic" data-key="{{key}}" title="{{text}}">{{label}}</a>
+              {{#if reaction}}<a class="react" data-action="tactic" data-key="{{key}}" data-reaction="1" title="Use as a Reaction (opposed roll vs the targeted pursuer)">react</a>{{/if}}</li>
+          {{/each}}
+          </ul>
+        </div>
+        <div class="box langs">
+          <h3>Languages <span class="hint">{{system.languagesKnown}} / {{system.languageLimit}}</span></h3>
+          {{#if langOver}}<p class="warn">More than CHA Rating allows.</p>{{/if}}
+          <div class="lang-grid">
+          {{#each languages}}<label class="check {{#if own}}own{{/if}}"><input type="checkbox" name="system.languages.{{key}}" {{#if checked}}checked{{/if}}> {{label}}</label>{{/each}}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- ======================= COMBAT ======================= --}}
+    <div class="tab-body" data-tab="combat">
+      <div class="ctc">
+        <div class="ctc-left">
+          <div class="ctc-dice">
+            <div class="die-box"><span>Attack</span><input type="number" name="system.combat.attack" value="{{system.combat.attack}}" data-dtype="Number"></div>
+            <div class="die-box"><span>Defend</span><input type="number" name="system.combat.defend" value="{{system.combat.defend}}" data-dtype="Number"></div>
+            <div class="die-actions">
+              <button type="button" data-action="combatDice" title="Roll 2d6 and place them (shift: higher die to Attack)"><i class="fa-solid fa-dice"></i> Roll dice</button>
+              <button type="button" data-action="clearDice" title="Start of your turn: clear dice and Vulnerable"><i class="fa-solid fa-broom"></i> New turn</button>
+            </div>
+          </div>
+          <div class="ctc-traits">
+            {{#each combatTraits}}<div><span class="lbl">{{label}} ({{abbr}})</span><span class="pair"><em>{{bonus}}</em><strong>{{rating}}</strong></span><span class="hint">Bonus · Rating</span></div>{{/each}}
+            <div><span class="lbl">MP</span><span class="pair"><strong>{{system.mp}}</strong></span></div>
+          </div>
+          <div class="box">
+            <h3>Handicaps</h3>
+            {{#each handicaps}}<p class="hc"><img src="{{img}}" alt=""> <strong>{{name}}</strong> <span class="hint">{{text}}</span></p>{{else}}<p class="hint">None. Add them from the token HUD.</p>{{/each}}
+            <label class="row"><span>Vulnerable markers (each {{vulnBonus}} to hit you)</span><input type="number" name="system.combat.vulnerable" value="{{system.combat.vulnerable}}" data-dtype="Number"></label>
+          </div>
+        </div>
+        <div class="ctc-right">
+          <h3 class="ctc-title">Combat Tactic</h3>
+          <label class="row"><span>Defense this round</span><select name="system.combat.defensive">{{#each defensive}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <div class="tactic-buttons">
+            {{#each tactics}}<button type="button" class="{{#if selected}}chosen{{/if}}" data-action="attack" data-tactic="{{key}}">{{label}}</button>{{/each}}
+          </div>
+          <p class="hint">Target a token, then click a tactic. AS = Attack die + AGI Rating (+1 from behind) vs DS = Defend die + SPD Rating; ties hit. Core damage = 1d6 + STR Rating. Shift-click skips the dialog.</p>
+          <label class="row"><span>Special 1</span><input type="text" name="system.combat.special1" value="{{system.combat.special1}}"></label>
+          <label class="row"><span>Special 2</span><input type="text" name="system.combat.special2" value="{{system.combat.special2}}"></label>
+        </div>
+      </div>
+    </div>
+
+    {{!-- ======================= ABILITIES ======================= --}}
+    <div class="tab-body" data-tab="abilities">
+      <div class="box">
+        <h3>{{profLabel}} Special Abilities <button type="button" class="mini-text add" data-action="newDay" title="Reset daily limits"><i class="fa-solid fa-sun"></i> New day</button></h3>
+        {{#each abilities}}
+        <div class="ability {{#unless ready}}locked{{/unless}}">
+          <div class="ab-head"><a data-action="ability" data-index="{{index}}" class="ab-name">{{name}}</a>
+            <span class="tag">{{whenLabel}}</span><span class="tag">{{reqText}}</span>{{#if rollText}}<span class="tag roll">{{rollText}}</span>{{/if}}
+            {{#if daily}}<span class="tag">{{daily.used}} / {{daily.max}} today</span>{{/if}}</div>
+          <p>{{text}}</p>
+        </div>
+        {{/each}}
+        {{#if dailyRows.length}}<div class="daily">{{#each dailyRows}}<label class="row"><span>{{label}} used today (of {{max}})</span><input type="number" name="system.daily.{{key}}" value="{{used}}" data-dtype="Number"></label>{{/each}}</div>{{/if}}
+      </div>
+      <div class="box">
+        <h3>Other abilities <a class="add" data-action="itemCreate" data-type="ability"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#each abilityItems}}<div class="item-row" data-item-id="{{id}}"><img src="{{img}}" alt=""><a data-action="itemUse">{{name}}</a><span class="ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></span></div>{{else}}<p class="hint">House rules or learned tricks.</p>{{/each}}
+      </div>
+    </div>
+
+    {{!-- ======================= HERBS & CARRYING ======================= --}}
+    <div class="tab-body" data-tab="gear">
+      <div class="box">
+        <h3>Carrying</h3>
+        <p>In the fur: <strong class="{{#if furOver}}warn{{/if}}">{{furCount}}</strong> of {{system.fur}} small items{{#if system.cheek}} · cheek pouches {{system.cheek}}{{/if}} · one larger item in the mouth. <span class="hint">Rabbits count to four; more is a thousand.</span></p>
+      </div>
+      <div class="box">
+        <h3>Herbs <a class="add" data-action="itemCreate" data-type="herb"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="items">
+          <thead><tr><th></th><th>Herb</th><th>Effect</th><th>Prepared</th><th>Qty</th><th>Carried</th><th></th></tr></thead>
+          {{#each herbs}}
+          <tr data-item-id="{{item.id}}">
+            <td><img src="{{item.img}}" alt=""></td>
+            <td><a data-action="itemUse" title="Use">{{item.name}}</a><div class="hint">{{s.effectClass}} · {{s.trait}} · {{s.delivery}}</div></td>
+            <td class="eff">{{s.effect}}</td>
+            <td><input type="checkbox" data-item-field="system.prepared" {{#if s.prepared}}checked{{/if}}></td>
+            <td><input type="number" class="qty" data-item-field="system.quantity" data-dtype="Number" value="{{s.quantity}}"></td>
+            <td class="hint">{{carry}}</td>
+            <td class="ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+          </tr>
+          {{else}}<tr><td colspan="7" class="hint">Drag herbs from the Herbal compendium.</td></tr>{{/each}}
+        </table>
+      </div>
+      <div class="box">
+        <h3>Items <a class="add" data-action="itemCreate" data-type="gear"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="items">
+          {{#each gear}}
+          <tr data-item-id="{{item.id}}">
+            <td><img src="{{item.img}}" alt=""></td>
+            <td><a data-action="itemUse">{{item.name}}</a></td>
+            <td><input type="number" class="qty" data-item-field="system.quantity" data-dtype="Number" value="{{s.quantity}}"></td>
+            <td class="hint">{{carry}}</td>
+            <td class="ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+          </tr>
+          {{else}}<tr><td class="hint">Acorns, berries, thorns, man-things.</td></tr>{{/each}}
+        </table>
+      </div>
+    </div>
+
+    {{!-- ======================= NOTES ======================= --}}
+    <div class="tab-body" data-tab="notes">
+      <div class="grid-2">
+        <label class="fld"><span>Home warren</span><input type="text" name="system.details.warren" value="{{system.details.warren}}"></label>
+        <label class="fld"><span>Hit point maximum</span><span class="inline"><label class="check"><input type="checkbox" name="system.hp.override" {{#if system.hp.override}}checked{{/if}}> Set by hand</label><span class="hint">{{system.hpFormulaText}} = {{system.hpCalc}}</span></span></label>
+      </div>
+      <div class="box"><h3>Biography</h3><div class="pm-slot" data-pm-name="system.details.biography" data-pm-enriched="enrichedBio"></div></div>
+      <div class="box"><h3>Notes</h3><div class="pm-slot" data-pm-name="system.details.notes" data-pm-enriched="enrichedNotes"></div></div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,2462 @@
+[
+ {
+  "name": "Stumpball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Herbal"
+  ],
+  "system": {
+   "number": 2,
+   "clarity": "Clear",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Breathe",
+   "effect": "reduces SML -1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 2 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Minty · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> reduces SML -1.</p>"
+  }
+ },
+ {
+  "name": "Golden Bolete",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 5,
+   "clarity": "Clear",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "increases CHA +1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 5 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases CHA +1.</p>"
+  }
+ },
+ {
+  "name": "Poison Mushroom",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Irritant"
+  ],
+  "system": {
+   "number": 7,
+   "clarity": "Clear",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "1d6 damage",
+   "formula": "1d6",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 7 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> 1d6 damage.</p>"
+  }
+ },
+ {
+  "name": "Ruffball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Injurious"
+  ],
+  "system": {
+   "number": 8,
+   "clarity": "Clear",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Breathe",
+   "effect": "increases STR +1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 8 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> increases STR +1.</p>"
+  }
+ },
+ {
+  "name": "Fluffyhead",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Soporific"
+  ],
+  "system": {
+   "number": 9,
+   "clarity": "Clear",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Contact",
+   "effect": "reduces AGI -1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 9 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Minty · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> reduces AGI -1.</p>"
+  }
+ },
+ {
+  "name": "Redberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 11,
+   "clarity": "Clear",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Contact",
+   "effect": "cure wounds SML*",
+   "formula": "@sml",
+   "kind": "heal",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 11 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Musky · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> cure wounds SML* (the preparer's SML Rating).</p>"
+  }
+ },
+ {
+  "name": "Mosquito Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 14,
+   "clarity": "Clear",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels mosquitoes",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 14 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels mosquitoes.</p>"
+  }
+ },
+ {
+  "name": "Joint-pine Cone",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Irritant"
+  ],
+  "system": {
+   "number": 15,
+   "clarity": "Clear",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "Increases AGI +1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 15 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> Increases AGI +1.</p>"
+  }
+ },
+ {
+  "name": "Lemonberry Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Injurious"
+  ],
+  "system": {
+   "number": 16,
+   "clarity": "Clear",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Eat",
+   "effect": "SML* damage",
+   "formula": "@sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 16 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> SML* (the preparer's SML Rating) damage.</p>"
+  }
+ },
+ {
+  "name": "Willow Bark",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Herbal"
+  ],
+  "system": {
+   "number": 18,
+   "clarity": "Clear",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "detects poison",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 18 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Minty · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> detects poison.</p>"
+  }
+ },
+ {
+  "name": "Willow Leaves",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 19,
+   "clarity": "Clear",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "reduces pain; cures fever & snuffles",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 19 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Musky · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> reduces pain; cures fever &amp; snuffles.</p>"
+  }
+ },
+ {
+  "name": "Locoweed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 21,
+   "clarity": "Clear",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Acrid",
+   "tone": "Mind",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "irrational behavior",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 21 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Mind. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> irrational behavior.</p>"
+  }
+ },
+ {
+  "name": "Tickweed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 22,
+   "clarity": "Clear",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels ticks",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 22 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels ticks.</p>"
+  }
+ },
+ {
+  "name": "Scritchweed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Irritant"
+  ],
+  "system": {
+   "number": 23,
+   "clarity": "Clear",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "causes itching; reduces SPD -1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 23 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> causes itching; reduces SPD -1.</p>"
+  }
+ },
+ {
+  "name": "Prickly Nettle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Injurious"
+  ],
+  "system": {
+   "number": 24,
+   "clarity": "Clear",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Contact",
+   "effect": "3 HP damage",
+   "formula": "3",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 24 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Pungent · Putrid. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> 3 HP damage.</p>"
+  }
+ },
+ {
+  "name": "White Snakeroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Herbal"
+  ],
+  "system": {
+   "number": 26,
+   "clarity": "Clear",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Tongue",
+   "effect": "3 HP damage; identify herb C & Q",
+   "formula": "3",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 26 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Minty · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Tongue.</p><p><strong>Effect:</strong> 3 HP damage; identify herb C &amp; Q.</p>"
+  }
+ },
+ {
+  "name": "Woodsorrel Bulb",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 27,
+   "clarity": "Clear",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "counters irritant herbs",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 27 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Musky · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> counters irritant herbs.</p>"
+  }
+ },
+ {
+  "name": "Quickberry Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Defensive"
+  ],
+  "system": {
+   "number": 28,
+   "clarity": "Clear",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Eat",
+   "effect": "increases SPD +1; decreases AGI -1",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 28 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Musky · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases SPD +1; decreases AGI -1.</p>"
+  }
+ },
+ {
+  "name": "Mad Iris",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 29,
+   "clarity": "Clear",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "attack at random",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 29 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> attack at random.</p>"
+  }
+ },
+ {
+  "name": "Flea Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Clear",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 30,
+   "clarity": "Clear",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels fleas",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 30 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Clear · Acrid · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels fleas.</p>"
+  }
+ },
+ {
+  "name": "Jelly Button",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 35,
+   "clarity": "Cloudy",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "cures shakes",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 35 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> cures shakes.</p>"
+  }
+ },
+ {
+  "name": "Snuffball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Defensive"
+  ],
+  "system": {
+   "number": 36,
+   "clarity": "Cloudy",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Breathe",
+   "effect": "causes sneezing; renders immobile",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 36 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> causes sneezing; renders immobile.</p>"
+  }
+ },
+ {
+  "name": "Bitter Mushroom",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Irritant"
+  ],
+  "system": {
+   "number": 39,
+   "clarity": "Cloudy",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "increases AGI +2",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 39 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Pungent · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases AGI +2.</p>"
+  }
+ },
+ {
+  "name": "Tuffball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Injurious"
+  ],
+  "system": {
+   "number": 40,
+   "clarity": "Cloudy",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Breathe",
+   "effect": "increases STR +2",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 40 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Pungent · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> increases STR +2.</p>"
+  }
+ },
+ {
+  "name": "Poppy Puff",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Soporific"
+  ],
+  "system": {
+   "number": 41,
+   "clarity": "Cloudy",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Minty",
+   "tone": "Mind",
+   "prep": "Lick",
+   "delivery": "Breathe",
+   "effect": "induces sleep ≤ 25 HP",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 41 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Minty · Mind. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> induces sleep ≤ 25 HP.</p>"
+  }
+ },
+ {
+  "name": "Falseflower Dust",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Herbal"
+  ],
+  "system": {
+   "number": 42,
+   "clarity": "Cloudy",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Breathe",
+   "effect": "mistake true herbs for poisonweed",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 42 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Minty · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> mistake true herbs for poisonweed.</p>"
+  }
+ },
+ {
+  "name": "Bounceberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 43,
+   "clarity": "Cloudy",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "increases CON +2",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 43 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases CON +2.</p>"
+  }
+ },
+ {
+  "name": "Cacomistletoe",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Defensive"
+  ],
+  "system": {
+   "number": 44,
+   "clarity": "Cloudy",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Eat",
+   "effect": "increases SPD +2; +4 for climbing",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 44 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases SPD +2; +4 for climbing.</p>"
+  }
+ },
+ {
+  "name": "Razzleberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 45,
+   "clarity": "Cloudy",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "acts upon suggestion (50%)",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 45 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Acrid · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> acts upon suggestion (50%).</p>"
+  }
+ },
+ {
+  "name": "Leech Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 46,
+   "clarity": "Cloudy",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels leeches",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 46 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Acrid · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels leeches.</p>"
+  }
+ },
+ {
+  "name": "Lemonberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Irritant"
+  ],
+  "system": {
+   "number": 47,
+   "clarity": "Cloudy",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Contact",
+   "effect": "blisters damage 1 HP/min",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 47 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Pungent · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> blisters damage 1 HP/min.</p>"
+  }
+ },
+ {
+  "name": "Truebark",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Herbal"
+  ],
+  "system": {
+   "number": 50,
+   "clarity": "Cloudy",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "detects poisonweed",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 50 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Minty · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> detects poisonweed.</p>"
+  }
+ },
+ {
+  "name": "Burning Nettle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 51,
+   "clarity": "Cloudy",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Contact",
+   "effect": "cures wounds 1d6 + SML*",
+   "formula": "1d6 + @sml",
+   "kind": "heal",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 51 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> cures wounds 1d6 + SML* (the preparer's SML Rating).</p>"
+  }
+ },
+ {
+  "name": "Dodgeweed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Defensive"
+  ],
+  "system": {
+   "number": 52,
+   "clarity": "Cloudy",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Eat",
+   "effect": "increases SPD +2; cures bumblefoot",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 52 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases SPD +2; cures bumblefoot.</p>"
+  }
+ },
+ {
+  "name": "Black Snakeroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 53,
+   "clarity": "Cloudy",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "3 HP damage; increases CHA +2",
+   "formula": "3",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 53 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Acrid · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> 3 HP damage; increases CHA +2.</p>"
+  }
+ },
+ {
+  "name": "Mite Weed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 54,
+   "clarity": "Cloudy",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels mites",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 54 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Acrid · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels mites.</p>"
+  }
+ },
+ {
+  "name": "Biting Nettle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Injurious"
+  ],
+  "system": {
+   "number": 56,
+   "clarity": "Cloudy",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Stem",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Contact",
+   "effect": "1d6 damage",
+   "formula": "1d6",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 56 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Pungent · Putrid. <strong>Source:</strong> Covert stem.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> 1d6 damage.</p>"
+  }
+ },
+ {
+  "name": "Slumberlily",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Soporific"
+  ],
+  "system": {
+   "number": 57,
+   "clarity": "Cloudy",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Eat",
+   "effect": "induces sleep ≤ 40 HP",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 57 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Minty · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> induces sleep ≤ 40 HP.</p>"
+  }
+ },
+ {
+  "name": "Wild Garlic",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 59,
+   "clarity": "Cloudy",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "cures poison SML*; eradicates flukes",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 59 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Musky · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> cures poison SML* (the preparer's SML Rating); eradicates flukes.</p>"
+  }
+ },
+ {
+  "name": "Warble Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 62,
+   "clarity": "Cloudy",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels warble flies",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 62 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Acrid · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels warble flies.</p>"
+  }
+ },
+ {
+  "name": "Lemonberry Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Cloudy",
+   "Injurious"
+  ],
+  "system": {
+   "number": 64,
+   "clarity": "Cloudy",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Eat",
+   "effect": "1d6 + SML*damage",
+   "formula": "1d6 + @sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 64 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Cloudy · Pungent · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> 1d6 + SML* (the preparer's SML Rating)damage.</p>"
+  }
+ },
+ {
+  "name": "Warble Cap",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 67,
+   "clarity": "Murky",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Rub",
+   "effect": "drives out warbles",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 67 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> drives out warbles.</p>"
+  }
+ },
+ {
+  "name": "Powderball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Defensive"
+  ],
+  "system": {
+   "number": 68,
+   "clarity": "Murky",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Breathe",
+   "effect": "temporary blindness",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 68 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> temporary blindness.</p>"
+  }
+ },
+ {
+  "name": "Bloodcap",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Irritant"
+  ],
+  "system": {
+   "number": 71,
+   "clarity": "Murky",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "wound bleeding; see Combat",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 71 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> wound bleeding; see Combat.</p>"
+  }
+ },
+ {
+  "name": "Jump Ball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Injurious"
+  ],
+  "system": {
+   "number": 72,
+   "clarity": "Murky",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Sniff",
+   "effect": "2x jumping distance",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 72 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Sniff.</p><p><strong>Effect:</strong> 2x jumping distance.</p>"
+  }
+ },
+ {
+  "name": "Fluffneedle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Soporific"
+  ],
+  "system": {
+   "number": 73,
+   "clarity": "Murky",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Breathe",
+   "effect": "induces sleep ≤ 40 HP",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 73 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Minty · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> induces sleep ≤ 40 HP.</p>"
+  }
+ },
+ {
+  "name": "Sunflower Dust",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Herbal"
+  ],
+  "system": {
+   "number": 74,
+   "clarity": "Murky",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "draws poison from food or herbs",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 74 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Minty · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> draws poison from food or herbs.</p>"
+  }
+ },
+ {
+  "name": "Pumpkin Seeds",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 75,
+   "clarity": "Murky",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "eradicates intestinal roundworms",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 75 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> eradicates intestinal roundworms.</p>"
+  }
+ },
+ {
+  "name": "Bounceberry Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Defensive"
+  ],
+  "system": {
+   "number": 76,
+   "clarity": "Murky",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Eat",
+   "effect": "increases SPD +3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 76 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases SPD +3.</p>"
+  }
+ },
+ {
+  "name": "Purpleberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 77,
+   "clarity": "Murky",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Contact",
+   "effect": "causes hallucination",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 77 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Acrid · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> causes hallucination.</p>"
+  }
+ },
+ {
+  "name": "Quickberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Irritant"
+  ],
+  "system": {
+   "number": 79,
+   "clarity": "Murky",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "trembling; decreases AGI -3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 79 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> trembling; decreases AGI -3.</p>"
+  }
+ },
+ {
+  "name": "Delicate Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Injurious"
+  ],
+  "system": {
+   "number": 80,
+   "clarity": "Murky",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Eat",
+   "effect": "increases STR + 3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 80 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases STR + 3.</p>"
+  }
+ },
+ {
+  "name": "Lotus Leaf",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Soporific"
+  ],
+  "system": {
+   "number": 81,
+   "clarity": "Murky",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Eat",
+   "effect": "induces sleep ≤ 60 HP",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 81 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Minty · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> induces sleep ≤ 60 HP.</p>"
+  }
+ },
+ {
+  "name": "Sunflower Sap",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Herbal"
+  ],
+  "system": {
+   "number": 82,
+   "clarity": "Murky",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "dissolves poisonweed",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 82 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Minty · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> dissolves poisonweed.</p>"
+  }
+ },
+ {
+  "name": "Lavender Leaf",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 83,
+   "clarity": "Murky",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "cures blisters & burns 2d6, & alopecia",
+   "formula": "2d6",
+   "kind": "heal",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 83 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> cures blisters &amp; burns 2d6, &amp; alopecia.</p>"
+  }
+ },
+ {
+  "name": "Rainbow Flower Sap",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 86,
+   "clarity": "Murky",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Lick",
+   "effect": "increases INT +3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 86 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Acrid · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Lick.</p><p><strong>Effect:</strong> increases INT +3.</p>"
+  }
+ },
+ {
+  "name": "Heart Leaf",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Irritant"
+  ],
+  "system": {
+   "number": 87,
+   "clarity": "Murky",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "Increase AGI +3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 87 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> Increase AGI +3.</p>"
+  }
+ },
+ {
+  "name": "Stinging Nettle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Injurious"
+  ],
+  "system": {
+   "number": 88,
+   "clarity": "Murky",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Contact",
+   "effect": "1d6 + SML* damage",
+   "formula": "1d6 + @sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 88 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> 1d6 + SML* (the preparer's SML Rating) damage.</p>"
+  }
+ },
+ {
+  "name": "Fireroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Herbal"
+  ],
+  "system": {
+   "number": 90,
+   "clarity": "Murky",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "ignites fire in direct sun",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 90 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Minty · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> ignites fire in direct sun.</p>"
+  }
+ },
+ {
+  "name": "Blind Iris",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 91,
+   "clarity": "Murky",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "cures tularemia, blindness",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 91 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> cures tularemia, blindness.</p>"
+  }
+ },
+ {
+  "name": "Mandrake",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Defensive"
+  ],
+  "system": {
+   "number": 92,
+   "clarity": "Murky",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Rub/Eat",
+   "effect": "rub: protect from injurious herbs; eat: causes hallucinations",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 92 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Musky · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Rub/Eat.</p><p><strong>Effect:</strong> rub: protect from injurious herbs; eat: causes hallucinations.</p>"
+  }
+ },
+ {
+  "name": "Goldenrod Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 94,
+   "clarity": "Murky",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Eat",
+   "effect": "halts effects of poison",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 94 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Acrid · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> halts effects of poison.</p>"
+  }
+ },
+ {
+  "name": "Sourroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Murky",
+   "Injurious"
+  ],
+  "system": {
+   "number": 96,
+   "clarity": "Murky",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Eat",
+   "effect": "2d6 + SML* damage",
+   "formula": "2d6 + @sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 96 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Murky · Pungent · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> 2d6 + SML* (the preparer's SML Rating) damage.</p>"
+  }
+ },
+ {
+  "name": "Wicked Mushroom",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Soporific"
+  ],
+  "system": {
+   "number": 97,
+   "clarity": "Dense",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Eat",
+   "effect": "increases MYS +2",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 97 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases MYS +2.</p>"
+  }
+ },
+ {
+  "name": "Snowcap",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 101,
+   "clarity": "Dense",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Acrid",
+   "tone": "Mind",
+   "prep": "Peel",
+   "delivery": "Eat",
+   "effect": "increases CHA +4",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 101 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Acrid · Mind. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases CHA +4.</p>"
+  }
+ },
+ {
+  "name": "Foul Ball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 102,
+   "clarity": "Dense",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Breathe",
+   "effect": "repel predators; attract carrion eaters",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 102 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Acrid · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> repel predators; attract carrion eaters.</p>"
+  }
+ },
+ {
+  "name": "Dung Fung",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Irritant"
+  ],
+  "system": {
+   "number": 103,
+   "clarity": "Dense",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Cap",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Contact",
+   "effect": "blisters damage 2 HP/minute",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 103 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Pungent · Fragrant. <strong>Source:</strong> Fungal cap.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> blisters damage 2 HP/minute.</p>"
+  }
+ },
+ {
+  "name": "Giant Puffball",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Injurious"
+  ],
+  "system": {
+   "number": 104,
+   "clarity": "Dense",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Oak Forest, Pine Wood, Mtn. Stream",
+   "source": "Fungal",
+   "part": "Ball",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Breathe",
+   "effect": "explodes when smashed, 3d6 damage",
+   "formula": "3d6",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 104 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Pungent · Putrid. <strong>Source:</strong> Fungal ball.</p><p><strong>Habitat:</strong> Oak Forest, Pine Wood, Mtn. Stream.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> explodes when smashed, 3d6 damage.</p>"
+  }
+ },
+ {
+  "name": "Golden Rain",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Soporific"
+  ],
+  "system": {
+   "number": 105,
+   "clarity": "Dense",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Breathe",
+   "effect": "induces sleep ≤ 60 HP",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 105 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Breathe.</p><p><strong>Effect:</strong> induces sleep ≤ 60 HP.</p>"
+  }
+ },
+ {
+  "name": "Carcass Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Herbal"
+  ],
+  "system": {
+   "number": 106,
+   "clarity": "Dense",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sprinkle",
+   "effect": "p.weed to green; cures leprosy, rabies",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 106 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sprinkle.</p><p><strong>Effect:</strong> p.weed to green; cures leprosy, rabies.</p>"
+  }
+ },
+ {
+  "name": "Hero Flower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Defensive"
+  ],
+  "system": {
+   "number": 108,
+   "clarity": "Dense",
+   "effectClass": "Defensive",
+   "trait": "SPD",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Musky",
+   "tone": "Putrid",
+   "prep": "Claw",
+   "delivery": "Eat",
+   "effect": "increases AGI & SPD +3",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Defensive</strong> herb (SPD), No. 108 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Musky · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Claw. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> increases AGI &amp; SPD +3.</p>"
+  }
+ },
+ {
+  "name": "Bitterberry",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Hypnotic"
+  ],
+  "system": {
+   "number": 109,
+   "clarity": "Dense",
+   "effectClass": "Hypnotic",
+   "trait": "CHA",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Fruit",
+   "quality": "Acrid",
+   "tone": "Fragrant",
+   "prep": "Peel",
+   "delivery": "Contact",
+   "effect": "acts upon suggestion (83%)",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Hypnotic</strong> herb (CHA), No. 109 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Acrid · Fragrant. <strong>Source:</strong> Floral fruit.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Peel. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> acts upon suggestion (83%).</p>"
+  }
+ },
+ {
+  "name": "Pestflower",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 110,
+   "clarity": "Dense",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Orchard, Rocky Hillside",
+   "source": "Floral",
+   "part": "Flower",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Rub",
+   "effect": "repels all pests; eradicates parasites",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 110 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Acrid · Putrid. <strong>Source:</strong> Floral flower.</p><p><strong>Habitat:</strong> Orchard, Rocky Hillside.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Rub.</p><p><strong>Effect:</strong> repels all pests; eradicates parasites.</p>"
+  }
+ },
+ {
+  "name": "Truebark Dust",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Herbal"
+  ],
+  "system": {
+   "number": 114,
+   "clarity": "Dense",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Sniff",
+   "effect": "increases SML +2",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 114 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Sniff.</p><p><strong>Effect:</strong> increases SML +2.</p>"
+  }
+ },
+ {
+  "name": "Rabbit Weed",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 115,
+   "clarity": "Dense",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "cures any disease",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 115 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Musky · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> cures any disease.</p>"
+  }
+ },
+ {
+  "name": "Sugarleaf",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Irritant"
+  ],
+  "system": {
+   "number": 119,
+   "clarity": "Dense",
+   "effectClass": "Irritant",
+   "trait": "AGI",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Leaf",
+   "quality": "Pungent",
+   "tone": "Fragrant",
+   "prep": "Brush",
+   "delivery": "Eat",
+   "effect": "damage if moving; effective paralysis",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Irritant</strong> herb (AGI), No. 119 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Pungent · Fragrant. <strong>Source:</strong> Overt leaf.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Brush. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> damage if moving; effective paralysis.</p>"
+  }
+ },
+ {
+  "name": "Fire Nettle",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Injurious"
+  ],
+  "system": {
+   "number": 120,
+   "clarity": "Dense",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Grassland, Marsh, Suburb",
+   "source": "Overt",
+   "part": "Stem",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Contact",
+   "effect": "2d6 + SML* damage",
+   "formula": "2d6 + @sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 120 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Pungent · Putrid. <strong>Source:</strong> Overt stem.</p><p><strong>Habitat:</strong> Grassland, Marsh, Suburb.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Contact.</p><p><strong>Effect:</strong> 2d6 + SML* (the preparer's SML Rating) damage.</p>"
+  }
+ },
+ {
+  "name": "Death Lily",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Soporific"
+  ],
+  "system": {
+   "number": 121,
+   "clarity": "Dense",
+   "effectClass": "Soporific",
+   "trait": "MYS",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Minty",
+   "tone": "Fragrant",
+   "prep": "Lick",
+   "delivery": "Eat",
+   "effect": "induces sleep in any; appears dead",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Soporific</strong> herb (MYS), No. 121 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Lick. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> induces sleep in any; appears dead.</p>"
+  }
+ },
+ {
+  "name": "Orchid Root",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Herbal"
+  ],
+  "system": {
+   "number": 122,
+   "clarity": "Dense",
+   "effectClass": "Herbal",
+   "trait": "SML",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Minty",
+   "tone": "Putrid",
+   "prep": "Crumble",
+   "delivery": "Eat",
+   "effect": "protects from all herbs",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Herbal</strong> herb (SML), No. 122 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Minty · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Crumble. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> protects from all herbs.</p>"
+  }
+ },
+ {
+  "name": "Lifemelt Garlic",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Medicinal"
+  ],
+  "system": {
+   "number": 123,
+   "clarity": "Dense",
+   "effectClass": "Medicinal",
+   "trait": "CON",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Bulb",
+   "quality": "Musky",
+   "tone": "Fragrant",
+   "prep": "Chew",
+   "delivery": "Eat",
+   "effect": "drives out brainworms",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Medicinal</strong> herb (CON), No. 123 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Musky · Fragrant. <strong>Source:</strong> Covert bulb.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Chew. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> drives out brainworms.</p>"
+  }
+ },
+ {
+  "name": "Arrowroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Prophylactic"
+  ],
+  "system": {
+   "number": 126,
+   "clarity": "Dense",
+   "effectClass": "Prophylactic",
+   "trait": "INT",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Acrid",
+   "tone": "Putrid",
+   "prep": "Skin",
+   "delivery": "Eat",
+   "effect": "protects from all poisons",
+   "formula": "",
+   "kind": "none",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Prophylactic</strong> herb (INT), No. 126 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Acrid · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Skin. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> protects from all poisons.</p>"
+  }
+ },
+ {
+  "name": "Bitterroot",
+  "type": "herb",
+  "img": "icons/svg/oak.svg",
+  "folder": [
+   "Dense",
+   "Injurious"
+  ],
+  "system": {
+   "number": 128,
+   "clarity": "Dense",
+   "effectClass": "Injurious",
+   "trait": "STR",
+   "habitat": "Farm, Brushland",
+   "source": "Covert",
+   "part": "Root",
+   "quality": "Pungent",
+   "tone": "Putrid",
+   "prep": "Squeeze",
+   "delivery": "Eat",
+   "effect": "3d6 + SML* damage",
+   "formula": "3d6 + @sml",
+   "kind": "damage",
+   "prepared": false,
+   "preparerSml": 0,
+   "quantity": 1,
+   "carried": "fur",
+   "description": "<p><strong>Injurious</strong> herb (STR), No. 128 on Black Adder's Honeycomb.</p><p><strong>Odor:</strong> Dense · Pungent · Putrid. <strong>Source:</strong> Covert root.</p><p><strong>Habitat:</strong> Farm, Brushland.</p><p><strong>Preparation:</strong> Squeeze. <strong>Delivery:</strong> Eat.</p><p><strong>Effect:</strong> 3d6 + SML* (the preparer's SML Rating) damage.</p>"
+  }
+ }
+]

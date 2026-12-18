@@ -1,0 +1,98 @@
+<div class="bnb-sheet">
+  <header class="sheet-head">
+    <img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Change portrait">
+    <div class="head-main">
+      <input class="char-name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+      <div class="head-fields">
+        <label class="fld"><span>Kind</span><select name="system.group">{{#each groups}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld"><span>Family / group</span><input type="text" name="system.category" value="{{system.category}}"></label>
+        <label class="fld narrow"><span>Spot DV</span><input type="number" name="system.spotDV" value="{{system.spotDV}}" data-dtype="Number"></label>
+        {{#if isPredator}}<label class="fld narrow"><span>iPD</span><input type="number" name="system.ipd" value="{{system.ipd}}" data-dtype="Number"></label>
+        {{else}}<label class="fld narrow"><span>FD</span><input type="number" name="system.fd" value="{{system.fd}}" data-dtype="Number"></label>
+        <label class="fld narrow"><span>Flee DV</span><input type="number" name="system.fleeDV" value="{{system.fleeDV}}" data-dtype="Number"></label>{{/if}}
+        <label class="fld narrow"><span>MP</span><input type="number" name="system.mp" value="{{system.mp}}" data-dtype="Number"></label>
+      </div>
+    </div>
+    <div class="vitals">
+      <div class="vital hp">
+        <span class="vital-label">Hit Points</span>
+        <div class="hp-pair">
+          <input type="number" name="system.hp.value" value="{{system.hp.value}}" data-dtype="Number">
+          <span class="slash">/</span>
+          <input type="number" name="system.hp.max" value="{{system.hp.max}}" data-dtype="Number">
+        </div>
+        <div class="mini-row">
+          <button type="button" class="mini" data-action="damage" title="Take damage"><i class="fa-solid fa-burst"></i></button>
+          <button type="button" class="mini" data-action="damage" data-heal="1" title="Heal"><i class="fa-solid fa-heart"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs">
+    <a data-action="sheetTab" data-tab="main">Stats &amp; Combat</a>
+    <a data-action="sheetTab" data-tab="notes">Description</a>
+  </nav>
+
+  <section class="tab-scroll">
+    <div class="tab-body" data-tab="main">
+      <div class="box">
+        <h3>Trait Ratings <span class="hint">Click to roll 1d6 + Rating vs a DV.</span></h3>
+        <div class="creature-traits">
+          {{#each traits}}
+          <div class="ct"><a data-action="check" data-trait="{{key}}" title="{{label}}">{{abbr}}</a>
+            <input type="number" name="system.traits.{{key}}.rating" value="{{rating}}" data-dtype="Number">
+            <input type="number" class="mod" name="system.traits.{{key}}.mod" value="{{mod}}" data-dtype="Number" title="Modifier">
+            <span class="total">{{total}}</span></div>
+          {{/each}}
+        </div>
+        <div class="grid-3">
+          <label class="fld"><span>Regular attacks (claw, bite, kick)</span><input type="text" name="system.attacks" value="{{system.attacks}}"></label>
+          <label class="fld narrow"><span>Armor (damage reduction)</span><input type="number" name="system.armor" value="{{system.armor}}" data-dtype="Number"></label>
+          <label class="fld narrow"><span>DS bonus</span><input type="number" name="system.dsBonus" value="{{system.dsBonus}}" data-dtype="Number"></label>
+          <label class="fld narrow"><span>Age class</span><input type="text" name="system.age" value="{{system.age}}"></label>
+        </div>
+        <label class="fld"><span>Special abilities</span><input type="text" name="system.special" value="{{system.special}}"></label>
+        <div class="save-row">
+          <button type="button" data-action="shock"><i class="fa-solid fa-bolt"></i> Shock save</button>
+          <button type="button" data-action="resistPoison"><i class="fa-solid fa-skull-crossbones"></i> Resist poison</button>
+        </div>
+      </div>
+
+      <div class="ctc">
+        <div class="ctc-left">
+          <div class="ctc-dice">
+            <div class="die-box"><span>Attack</span><input type="number" name="system.combat.attack" value="{{system.combat.attack}}" data-dtype="Number"></div>
+            <div class="die-box"><span>Defend</span><input type="number" name="system.combat.defend" value="{{system.combat.defend}}" data-dtype="Number"></div>
+            <div class="die-actions">
+              <button type="button" data-action="combatDice"><i class="fa-solid fa-dice"></i> Roll dice</button>
+              <button type="button" data-action="clearDice"><i class="fa-solid fa-broom"></i> New turn</button>
+            </div>
+          </div>
+          <label class="row"><span>Vulnerable markers (each {{vulnBonus}} to hit)</span><input type="number" name="system.combat.vulnerable" value="{{system.combat.vulnerable}}" data-dtype="Number"></label>
+          <div class="box">
+            <h3>Handicaps</h3>
+            {{#each handicaps}}<p class="hc"><img src="{{img}}" alt=""> <strong>{{name}}</strong> <span class="hint">{{text}}</span></p>{{else}}<p class="hint">None.</p>{{/each}}
+          </div>
+        </div>
+        <div class="ctc-right">
+          <h3 class="ctc-title">Combat Tactic</h3>
+          <label class="row"><span>Defense this round</span><select name="system.combat.defensive">{{#each defensive}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <div class="tactic-buttons">{{#each tactics}}<button type="button" class="{{#if selected}}chosen{{/if}}" data-action="attack" data-tactic="{{key}}">{{label}}</button>{{/each}}</div>
+          <p class="hint">Most predators withdraw at half HP and turn defensive once damage reaches their CON Rating.</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Ability items <a class="add" data-action="itemCreate" data-type="ability"><i class="fa-solid fa-plus"></i></a></h3>
+        {{#each abilityItems}}<div class="item-row" data-item-id="{{id}}"><img src="{{img}}" alt=""><a data-action="itemUse">{{name}}</a><span class="ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></span></div>{{else}}<p class="hint">None.</p>{{/each}}
+      </div>
+    </div>
+
+    <div class="tab-body" data-tab="notes">
+      <label class="fld"><span>Language</span><input type="text" name="system.language" value="{{system.language}}"></label>
+      <div class="box"><h3>Description</h3><div class="pm-slot" data-pm-name="system.description" data-pm-enriched="enrichedDesc"></div></div>
+      <div class="box"><h3>GM notes</h3><div class="pm-slot" data-pm-name="system.notes" data-pm-enriched="enrichedNotes"></div></div>
+    </div>
+  </section>
+</div>
